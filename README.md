@@ -155,7 +155,7 @@ npm run dev
 
 Explore the live portfolio here:
 
-👉 ** https://vercel.com/yashaswini-hr-projects/my-portfolio/4r4p5iLrHNAZWqLCczYYtoHxyq71 **
+👉 ** https://my-portfolio-mauve-six-38.vercel.app/ **
 
 ---
 
