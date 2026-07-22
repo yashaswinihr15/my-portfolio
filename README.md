@@ -1,72 +1,207 @@
-# Modern Developer Portfolio
+# 🌐 Yashaswini H R - Developer Portfolio
 
-A premium, elegant, and fully responsive developer portfolio built with React (Vite), Tailwind CSS, Framer Motion, and Lucide React. 
+<div align="center">
 
-## 🌟 Features
+### Full Stack Developer | AI Enthusiast | Computer Science Undergraduate
 
-- **Modern & Premium UI:** Sleek dark mode design with glassmorphism, soft shadows, and clean typography.
-- **Fully Responsive:** Flawless experience across desktop, laptop, tablet, and mobile devices.
-- **Smooth Animations:** Built-in scroll animations, hover effects, and page transitions using Framer Motion.
-- **Modular Architecture:** Clean code structure with reusable React components for easy maintenance and customization.
-- **Ready for Customization:** Organized placeholder data – just drop in your actual projects, skills, and personal information!
+A modern portfolio showcasing my projects, technical skills, and passion for building web applications and AI-powered solutions.
 
-## 🚀 Tech Stack
+[🌍 Live Demo](https://your-portfolio-link.vercel.app) • [💼 LinkedIn](https://linkedin.com/in/your-profile) • [📧 Email](mailto:your-email@example.com)
 
-- **Framework:** React (Vite)
-- **Styling:** Tailwind CSS v4
-- **Animations:** Framer Motion
-- **Icons:** Lucide React
-- **Utilities:** clsx, tailwind-merge
+</div>
 
-## 📂 Project Structure
+---
 
+## 📖 About
+
+This portfolio highlights my projects, technical skills, and journey as a Computer Science undergraduate focused on Full Stack Development and Artificial Intelligence.
+
+Built with a clean, responsive design to provide an engaging experience across all devices.
+
+---
+
+## ✨ Features
+
+- 🎨 Modern & Responsive UI
+- ⚡ Smooth Animations
+- 👩‍💻 About Me
+- 🛠️ Skills Showcase
+- 🚀 Featured Projects
+- 📄 Resume Download
+- 📊 GitHub Statistics
+- 📬 Contact Section
+
+---
+
+## 🚀 Featured Projects
+
+### 🤖 NoteVerse AI
+
+An AI-powered learning platform that converts lecture content into smart study materials.
+
+**Highlights**
+
+- AI Summaries
+- Flashcards
+- Quiz Generation
+- Mind Maps
+- AI Chatbot
+
+**Tech Stack**
+
+React • FastAPI • MongoDB • Groq API • Tailwind CSS
+
+---
+
+### 🏥 Healthcare Management System
+
+A Django-based application for managing patients and doctors with secure role-based dashboards.
+
+**Features**
+
+- Authentication
+- Patient & Doctor Dashboards
+- Profile Management
+- CRUD Operations
+
+---
+
+### 🏠 Hostel Management System
+
+A web application for managing hostel operations and student accommodation.
+
+**Features**
+
+- Student Management
+- Room Allocation
+- Authentication
+- Admin Dashboard
+
+---
+
+### ⚙️ CI/CD Portfolio Deployment
+
+Automated portfolio deployment using GitHub Actions for a streamlined development workflow.
+
+---
+
+## 🛠 Tech Stack
+
+### Frontend
+
+- React
+- JavaScript
+- HTML5
+- CSS3
+- Tailwind CSS
+- Vite
+
+### Backend
+
+- FastAPI
+- Django
+- Node.js
+- Express.js
+
+### Database
+
+- MongoDB
+- MySQL
+
+### Tools
+
+- Git
+- GitHub
+- Docker
+- Postman
+- VS Code
+
+---
+
+## 📂 Folder Structure
+
+```text
+portfolio/
+├── public/
+├── src/
+│   ├── assets/
+│   ├── components/
+│   ├── sections/
+│   ├── utils/
+│   └── App.jsx
+├── package.json
+├── vite.config.js
+└── README.md
 ```
-src/
-├── assets/        # Images, fonts, and static assets
-├── components/    # Reusable UI components (Button, Card, Section, etc.)
-├── data/          # JSON/JS files for portfolio content
-├── hooks/         # Custom React hooks
-├── sections/      # Major page sections (Hero, About, Projects, etc.)
-├── utils/         # Helper functions (e.g., class merging)
-├── App.jsx        # Main application layout and assembly
-├── main.jsx       # React entry point
-└── index.css      # Global styles and Tailwind configuration
+
+---
+
+## ⚡ Getting Started
+
+Clone the repository
+
+```bash
+git clone https://github.com/yashaswinihr15/portfolio.git
 ```
 
-## 🛠️ Getting Started
+Navigate to the project
 
-### Prerequisites
-Make sure you have [Node.js](https://nodejs.org/) installed on your machine.
+```bash
+cd portfolio
+```
 
-### Installation
+Install dependencies
 
-1. **Clone the repository (or extract the project):**
-   ```bash
-   git clone <repository-url>
-   cd portfolio
-   ```
+```bash
+npm install
+```
 
-2. **Install dependencies:**
-   ```bash
-   npm install
-   ```
+Start the development server
 
-3. **Start the development server:**
-   ```bash
-   npm run dev
-   ```
+```bash
+npm run dev
+```
 
-4. **Build for production:**
-   ```bash
-   npm run build
-   ```
+---
 
-## 🎨 Customization Guide
+## 🌍 Live Demo
 
-To personalize this portfolio, update the components in the `src/sections/` directory with your real data. The project uses placeholder text, images, and data arrays which you can easily replace.
+Explore the live portfolio here:
 
-- **Colors:** You can modify the core theme variables in `src/index.css`.
-- **Fonts:** Google Fonts (Inter and Poppins) are included in `index.html`.
+👉 **https://your-portfolio-link.vercel.app**
 
-## 📄 License
-This project is open-source and available under the MIT License.
+---
+
+## 📄 Resume
+
+My latest resume is available directly through the portfolio website.
+
+---
+
+## 📬 Contact
+
+Feel free to connect for internships, collaborations, or software development opportunities.
+
+- 📧 **Email:** your-email@example.com
+- 💼 **LinkedIn:** https://linkedin.com/in/your-profile
+- 💻 **GitHub:** https://github.com/yashaswinihr15
+
+---
+
+
+
+---
+
+## ⭐ Support
+
+If you found this portfolio helpful, consider giving the repository a ⭐.
+
+---
+
+<div align="center">
+
+### Thanks for visiting! 🚀
+
+Made with ❤️ by **Yashaswini H R**
+
+</div>
