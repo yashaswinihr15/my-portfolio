@@ -6,7 +6,6 @@
 
 A modern portfolio showcasing my projects, technical skills, and passion for building web applications and AI-powered solutions.
 
-[🌍 Live Demo](https://your-portfolio-link.vercel.app) • [💼 LinkedIn](https://linkedin.com/in/your-profile) • [📧 Email](mailto:your-email@example.com)
 
 </div>
 
@@ -53,18 +52,6 @@ React • FastAPI • MongoDB • Groq API • Tailwind CSS
 
 ---
 
-### 🏥 Healthcare Management System
-
-A Django-based application for managing patients and doctors with secure role-based dashboards.
-
-**Features**
-
-- Authentication
-- Patient & Doctor Dashboards
-- Profile Management
-- CRUD Operations
-
----
 
 ### 🏠 Hostel Management System
 
@@ -168,7 +155,7 @@ npm run dev
 
 Explore the live portfolio here:
 
-👉 **https://your-portfolio-link.vercel.app**
+👉 ** https://vercel.com/yashaswini-hr-projects/my-portfolio/4r4p5iLrHNAZWqLCczYYtoHxyq71 **
 
 ---
 
@@ -182,8 +169,8 @@ My latest resume is available directly through the portfolio website.
 
 Feel free to connect for internships, collaborations, or software development opportunities.
 
-- 📧 **Email:** your-email@example.com
-- 💼 **LinkedIn:** https://linkedin.com/in/your-profile
+- 📧 **Email:** yashaswinihr03@example.com
+- 💼 **LinkedIn:** http://linkedin.com/in/yashaswini-hr
 - 💻 **GitHub:** https://github.com/yashaswinihr15
 
 ---
