@@ -31,7 +31,7 @@ export function Footer() {
         </div>
 
         <div className="flex flex-col md:flex-row justify-between items-center gap-4 text-sm text-text-secondary">
-          <p>&copy; {currentYear} John Doe. All rights reserved.</p>
+          <p>&copy; {currentYear} Yashaswini H R. All rights reserved.</p>
           
           <Button 
             variant="ghost" 

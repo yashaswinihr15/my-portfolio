@@ -13,17 +13,17 @@ const skillCategories = [
   {
     title: 'Frontend',
     icon: <Layout className="text-accent" />,
-    skills: ['React', 'Next.js', 'Tailwind CSS', 'Framer Motion', 'Vue.js']
+    skills: ['React', 'Next.js', 'Tailwind CSS', 'Framer Motion']
   },
   {
     title: 'Backend',
     icon: <Server className="text-primary" />,
-    skills: ['Node.js', 'Express', 'Django', 'REST APIs', 'GraphQL']
+    skills: ['Node.js', 'Express', 'Django', 'REST APIs']
   },
   {
     title: 'Databases',
     icon: <Database className="text-accent" />,
-    skills: ['MongoDB', 'PostgreSQL', 'Redis', 'Firebase', 'MySQL']
+    skills: ['MongoDB', 'Redis', 'Firebase', 'MySQL']
   },
   {
     title: 'Tools',
@@ -48,11 +48,12 @@ const containerVariants = {
 };
 
 const itemVariants = {
-  hidden: { opacity: 0, y: 20 },
+  hidden: { opacity: 0, y: 30, scale: 0.8 },
   visible: {
     opacity: 1,
     y: 0,
-    transition: { duration: 0.5 }
+    scale: 1,
+    transition: { type: "spring", stiffness: 100, damping: 12 }
   }
 };
 

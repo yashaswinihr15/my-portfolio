@@ -16,10 +16,10 @@ export function Contact() {
       <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 mt-12">
         {/* Contact Info */}
         <motion.div
-          initial={{ opacity: 0, x: -30 }}
-          whileInView={{ opacity: 1, x: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6 }}
+          initial={{ opacity: 0, x: -40, scale: 0.9 }}
+          whileInView={{ opacity: 1, x: 0, scale: 1 }}
+          viewport={{ once: true, margin: "-50px" }}
+          transition={{ type: "spring", stiffness: 100, damping: 12 }}
           className="space-y-8"
         >
           <div>
@@ -36,7 +36,7 @@ export function Contact() {
               </div>
               <div>
                 <h4 className="font-semibold text-text-secondary text-sm">Email</h4>
-                <p className="font-medium text-text-main">hello@example.com</p>
+                <p className="font-medium text-text-main">yashaswinihr03@example.com</p>
               </div>
             </Card>
 
@@ -56,7 +56,7 @@ export function Contact() {
               </div>
               <div>
                 <h4 className="font-semibold text-text-secondary text-sm">Location</h4>
-                <p className="font-medium text-text-main">San Francisco, CA</p>
+                <p className="font-medium text-text-main">Mysore,India</p>
               </div>
             </Card>
           </div>
@@ -64,10 +64,10 @@ export function Contact() {
 
         {/* Contact Form Placeholder */}
         <motion.div
-          initial={{ opacity: 0, x: 30 }}
-          whileInView={{ opacity: 1, x: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.6, delay: 0.2 }}
+          initial={{ opacity: 0, x: 40, scale: 0.9 }}
+          whileInView={{ opacity: 1, x: 0, scale: 1 }}
+          viewport={{ once: true, margin: "-50px" }}
+          transition={{ type: "spring", stiffness: 100, damping: 12, delay: 0.2 }}
         >
           <Card className="p-8">
             <form className="space-y-6" onSubmit={(e) => e.preventDefault()}>
@@ -77,7 +77,7 @@ export function Contact() {
                   type="text" 
                   id="name" 
                   className="w-full bg-background/50 border border-white/10 rounded-lg px-4 py-3 text-text-main focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors"
-                  placeholder="John Doe"
+                  placeholder="ABC"
                 />
               </div>
               
@@ -87,7 +87,7 @@ export function Contact() {
                   type="email" 
                   id="email" 
                   className="w-full bg-background/50 border border-white/10 rounded-lg px-4 py-3 text-text-main focus:outline-none focus:border-primary focus:ring-1 focus:ring-primary transition-colors"
-                  placeholder="john@example.com"
+                  placeholder="abc@example.com"
                 />
               </div>
               
